@@ -1,0 +1,12 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Member', typeNamePlural: 'Members', title: { value: 'UserName' } }
+annotate entity ZC_BMD20_Member with
+{
+  @UI.facet: [ { id: 'General', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE, label: 'General', position: 10 } ]
+  @UI.hidden: true
+  MemberUUID;
+  @UI: { lineItem: [ { position: 10 } ], identification: [ { position: 10 } ] }
+  UserName;
+  @UI: { lineItem: [ { position: 20 } ], identification: [ { position: 20 } ] }
+  MemberRole;
+}
