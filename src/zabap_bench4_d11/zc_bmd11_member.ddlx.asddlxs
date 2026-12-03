@@ -9,4 +9,6 @@ annotate entity ZC_BMD11_Member with
   UserName;
   @UI: { lineItem: [ { position: 20 } ], identification: [ { position: 20 } ] }
   MemberRole;
+  @UI: { lineItem: [ { position: 30 } ], identification: [ { position: 30 } ] }
+  Email;
 }
