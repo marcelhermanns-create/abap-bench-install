@@ -119,6 +119,192 @@
       "parent": "ZABAP_BENCH4_INST",
       "languageVersion": "abapCloud",
       "description": "Benchmark D20: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH5_A",
+      "parent": "ZABAP_BENCH4",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark 5: on-stack runs"
+    },
+    {
+      "name": "ZABAP_BENCH4_D21",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D21: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D22",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D22: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D23",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D23: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D24",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D24: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D25",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D25: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D26",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D26: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D27",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D27: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D28",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D28: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D29",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D29: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D30",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D30: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D31",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D31: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D32",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D32: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D33",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D33: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D34",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D34: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D35",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D35: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D51",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D51: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D52",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D52: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D53",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D53: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D54",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D54: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D55",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D55: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D56",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D56: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D57",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D57: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D58",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D58: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D59",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D59: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D60",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D60: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D61",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D61: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D62",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D62: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D63",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D63: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D64",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D64: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D65",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D65: project BO"
     }
   ],
   "repositories": [
