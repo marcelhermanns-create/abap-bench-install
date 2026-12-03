@@ -1,7 +1,7 @@
 {
   "BASEINFO": {
     "FROM": [
-      "ZR_BMB1_NOTE"
+      "ZBMB2_NOTE"
     ],
     "ASSOCIATED": []
   }

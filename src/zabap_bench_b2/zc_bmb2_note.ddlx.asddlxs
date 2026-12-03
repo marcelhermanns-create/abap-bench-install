@@ -1,6 +1,7 @@
 @Metadata.layer: #CORE
-@UI.headerInfo: { typeName: 'Note', typeNamePlural: 'Notes', title: { value: 'Title' } }
-annotate entity ZC_BMB1_NOTE with
+@UI.headerInfo: { typeName: 'Note', typeNamePlural: 'Notes',
+                  title: { value: 'Title' } }
+annotate entity ZC_BMB2_NOTE with
 {
   @UI.facet: [ { id: 'General', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE,
                  label: 'General', position: 10 } ]

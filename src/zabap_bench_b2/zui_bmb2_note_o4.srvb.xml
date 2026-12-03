@@ -4,28 +4,28 @@
   <asx:values>
    <SRVB>
     <METADATA>
-     <NAME>ZUI_BMB1_NOTE_O4</NAME>
+     <NAME>ZUI_BMB2_NOTE_O4</NAME>
      <TYPE>SRVB/SVB</TYPE>
-     <DESCRIPTION>Benchmark B1: notes</DESCRIPTION>
+     <DESCRIPTION>Benchmark B2: notes</DESCRIPTION>
      <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
     </METADATA>
     <CONTENT>
      <BIND_TYPE_IMPL>
-      <NAME>ZUI_BMB1_NOTE_O4</NAME>
+      <NAME>ZUI_BMB2_NOTE_O4</NAME>
      </BIND_TYPE_IMPL>
      <BIND_TYPE>ODATA</BIND_TYPE>
      <BIND_TYPE_VERSION>V4</BIND_TYPE_VERSION>
      <SERVICES>
       <item>
-       <SERVICE_NAME>ZUI_BMB1_NOTE_O4</SERVICE_NAME>
+       <SERVICE_NAME>ZUI_BMB2_NOTE_O4</SERVICE_NAME>
        <SERVICE_CONTENT>
         <item>
          <SERVICE_VERSION>0001</SERVICE_VERSION>
          <RELEASE_STATE>NOT_RELEASED</RELEASE_STATE>
          <SRVD_REF>
-          <URI>/sap/bc/adt/ddic/srvd/sources/zui_bmb1_note</URI>
+          <URI>/sap/bc/adt/ddic/srvd/sources/zui_bmb2_note</URI>
           <TYPE>SRVD/SRV</TYPE>
-          <NAME>ZUI_BMB1_NOTE</NAME>
+          <NAME>ZUI_BMB2_NOTE</NAME>
          </SRVD_REF>
          <BIND_TYPE_DATA>
           <CONTENT>

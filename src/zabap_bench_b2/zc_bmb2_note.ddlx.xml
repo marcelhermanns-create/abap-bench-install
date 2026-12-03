@@ -4,8 +4,8 @@
   <asx:values>
    <DDLX>
     <METADATA>
-     <NAME>ZC_BMB1_NOTE</NAME>
-     <DESCRIPTION>Benchmark B1: note</DESCRIPTION>
+     <NAME>ZC_BMB2_NOTE</NAME>
+     <DESCRIPTION>Benchmark B2: note (metadata)</DESCRIPTION>
      <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
      <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
     </METADATA>
