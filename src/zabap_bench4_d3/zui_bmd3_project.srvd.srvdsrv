@@ -1,7 +1,0 @@
-@EndUserText.label: 'Benchmark D3: projects'
-define service ZUI_BMD3_Project {
-  expose ZC_BMD3_Project as Project;
-  expose ZC_BMD3_Phase   as Phase;
-  expose ZC_BMD3_Task    as Task;
-  expose ZC_BMD3_Member  as Member;
-}
