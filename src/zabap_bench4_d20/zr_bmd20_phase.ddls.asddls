@@ -9,6 +9,7 @@ define view entity ZR_BMD20_Phase
       ProjectUUID,
       Title,
       SequenceNo,
+      PlannedEnd,
       LocalLastChangedAt,
       _Project,
       _Task
