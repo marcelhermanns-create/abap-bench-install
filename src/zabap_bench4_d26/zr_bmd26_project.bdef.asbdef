@@ -1,0 +1,69 @@
+managed;
+
+define behavior for ZR_BMD26_Project alias Project
+persistent table zbmd26_prj
+lock master
+etag master LocalLastChangedAt
+{
+  create; update; delete;
+  association _Phase { create; }
+  association _Member { create; }
+  field ( readonly, numbering : managed ) ProjectUUID;
+  field ( readonly ) CreatedBy, CreatedAt, LastChangedAt, LocalLastChangedAt;
+  mapping for zbmd26_prj
+  {
+    ProjectUUID = project_uuid; ProjectID = project_id; Title = title; Status = status;
+    CreatedBy = created_by; CreatedAt = created_at; LastChangedAt = last_changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}
+
+define behavior for ZR_BMD26_Phase alias Phase
+persistent table zbmd26_phs
+lock dependent by _Project
+etag master LocalLastChangedAt
+{
+  update; delete;
+  association _Project;
+  association _Task { create; }
+  field ( readonly, numbering : managed ) PhaseUUID;
+  field ( readonly ) ProjectUUID, LocalLastChangedAt;
+  mapping for zbmd26_phs
+  {
+    PhaseUUID = phase_uuid; ProjectUUID = project_uuid; Title = title; SequenceNo = sequence_no;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}
+
+define behavior for ZR_BMD26_Task alias Task
+persistent table zbmd26_tsk
+lock dependent by _Project
+etag master LocalLastChangedAt
+{
+  update; delete;
+  association _Phase;
+  association _Project;
+  field ( readonly, numbering : managed ) TaskUUID;
+  field ( readonly ) PhaseUUID, ProjectUUID, LocalLastChangedAt;
+  mapping for zbmd26_tsk
+  {
+    TaskUUID = task_uuid; PhaseUUID = phase_uuid; ProjectUUID = project_uuid; Title = title;
+    IsDone = is_done; LocalLastChangedAt = local_last_changed_at;
+  }
+}
+
+define behavior for ZR_BMD26_Member alias Member
+persistent table zbmd26_mbr
+lock dependent by _Project
+etag master LocalLastChangedAt
+{
+  update; delete;
+  association _Project;
+  field ( readonly, numbering : managed ) MemberUUID;
+  field ( readonly ) ProjectUUID, LocalLastChangedAt;
+  mapping for zbmd26_mbr
+  {
+    MemberUUID = member_uuid; ProjectUUID = project_uuid; UserName = user_name;
+    MemberRole = member_role; LocalLastChangedAt = local_last_changed_at;
+  }
+}
