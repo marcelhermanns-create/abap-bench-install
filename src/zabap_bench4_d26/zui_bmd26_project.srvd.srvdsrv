@@ -1,0 +1,7 @@
+@EndUserText.label: 'Benchmark D26: projects'
+define service ZUI_BMD26_Project {
+  expose ZC_BMD26_Project as Project;
+  expose ZC_BMD26_Phase   as Phase;
+  expose ZC_BMD26_Task    as Task;
+  expose ZC_BMD26_Member  as Member;
+}
