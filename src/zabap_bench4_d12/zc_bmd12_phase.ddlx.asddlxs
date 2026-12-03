@@ -1,0 +1,13 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Phase', typeNamePlural: 'Phases', title: { value: 'Title' } }
+annotate entity ZC_BMD12_Phase with
+{
+  @UI.facet: [ { id: 'General', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE, label: 'General', position: 10 },
+               { id: 'Tasks',   purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Tasks', position: 20, targetElement: '_Task' } ]
+  @UI.hidden: true
+  PhaseUUID;
+  @UI: { lineItem: [ { position: 10 } ], identification: [ { position: 10 } ] }
+  SequenceNo;
+  @UI: { lineItem: [ { position: 20 } ], identification: [ { position: 20 } ] }
+  Title;
+}
