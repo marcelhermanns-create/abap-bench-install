@@ -9,4 +9,8 @@ annotate entity ZC_BMD16_Task with
   Title;
   @UI: { lineItem: [ { position: 20 } ], identification: [ { position: 20 } ] }
   IsDone;
+  @UI: { lineItem: [ { position: 30 } ], identification: [ { position: 30 } ] }
+  Priority;
+  @UI: { lineItem: [ { position: 40 } ], identification: [ { position: 40 } ] }
+  DueDate;
 }
