@@ -7,6 +7,7 @@ define view entity ZI_BMD13_Phase
       project_uuid          as ProjectUUID,
       title                 as Title,
       sequence_no           as SequenceNo,
+      planned_end           as PlannedEnd,
       @Semantics.systemDateTime.localInstanceLastChangedAt: true
       local_last_changed_at as LocalLastChangedAt
 }

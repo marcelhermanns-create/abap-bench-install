@@ -7,6 +7,7 @@ define view entity ZI_BMD13_Member
       project_uuid          as ProjectUUID,
       user_name             as UserName,
       member_role           as MemberRole,
+      email                 as Email,
       @Semantics.systemDateTime.localInstanceLastChangedAt: true
       local_last_changed_at as LocalLastChangedAt
 }
