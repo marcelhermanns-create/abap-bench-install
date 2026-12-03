@@ -8,6 +8,7 @@ define view entity ZC_BMD16_Phase
       ProjectUUID,
       Title,
       SequenceNo,
+      PlannedEnd,
       LocalLastChangedAt,
       _Project : redirected to parent ZC_BMD16_Project,
       _Task    : redirected to composition child ZC_BMD16_Task
