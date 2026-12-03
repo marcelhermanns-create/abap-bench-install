@@ -8,6 +8,8 @@ define view entity ZI_BMD17_Task
       project_uuid          as ProjectUUID,
       title                 as Title,
       is_done               as IsDone,
+      priority              as Priority,
+      due_date              as DueDate,
       @Semantics.systemDateTime.localInstanceLastChangedAt: true
       local_last_changed_at as LocalLastChangedAt
 }
