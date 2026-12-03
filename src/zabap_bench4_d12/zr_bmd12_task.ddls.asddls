@@ -10,6 +10,8 @@ define view entity ZR_BMD12_Task
       ProjectUUID,
       Title,
       IsDone,
+      Priority,
+      DueDate,
       LocalLastChangedAt,
       _Phase,
       _Project
