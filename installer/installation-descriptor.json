@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "rootPackage": "ZABAP_BENCH",
+  "rootPackage": "ZABAP_BENCH4",
   "packages": [
-    { "name": "ZABAP_BENCH_INST", "parent": "ZABAP_BENCH", "languageVersion": "abapCloud", "description": "Benchmark install (temporary)" },
-    { "name": "ZABAP_BENCH_C2", "parent": "ZABAP_BENCH_INST", "languageVersion": "abapCloud", "description": "Benchmark C2: notes app" }
+    { "name": "ZABAP_BENCH4_INST", "parent": "ZABAP_BENCH4", "languageVersion": "abapCloud", "description": "Benchmark 4 install (temporary)" },
+    { "name": "ZABAP_BENCH4_D1", "parent": "ZABAP_BENCH4_INST", "languageVersion": "abapCloud", "description": "Benchmark D1: project BO" },
+    { "name": "ZABAP_BENCH4_D2", "parent": "ZABAP_BENCH4_INST", "languageVersion": "abapCloud", "description": "Benchmark D2: project BO" }
   ],
   "repositories": [
     { "name": "Benchmark install", "url": "https://github.com/marcelhermanns-create/abap-bench-install",
-      "package": "ZABAP_BENCH_INST", "optional": false, "dependsOn": [],
-      "description": "Temporary repository: installer timing of benchmark run C2." }
+      "package": "ZABAP_BENCH4_INST", "optional": false, "dependsOn": [],
+      "description": "Temporary repository: benchmark 4 (off-stack via MCP)." }
   ]
 }
