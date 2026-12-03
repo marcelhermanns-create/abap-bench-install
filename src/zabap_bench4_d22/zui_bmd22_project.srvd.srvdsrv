@@ -1,0 +1,7 @@
+@EndUserText.label: 'Benchmark D22: projects'
+define service ZUI_BMD22_Project {
+  expose ZC_BMD22_Project as Project;
+  expose ZC_BMD22_Phase   as Phase;
+  expose ZC_BMD22_Task    as Task;
+  expose ZC_BMD22_Member  as Member;
+}
