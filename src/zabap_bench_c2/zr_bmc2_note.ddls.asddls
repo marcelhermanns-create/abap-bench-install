@@ -1,7 +1,7 @@
 @AccessControl.authorizationCheck: #NOT_REQUIRED
-@EndUserText.label: 'Benchmark C1: note'
-define root view entity ZR_BMC1_NOTE
-  as select from zbmc1_note
+@EndUserText.label: 'Benchmark C2: note'
+define root view entity ZR_BMC2_NOTE
+  as select from zbmc2_note
 {
   key note_uuid          as NoteUuid,
       title              as Title,

@@ -3,13 +3,12 @@
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
    <SRVD>
-    <NAME>ZUI_BMC1_NOTE</NAME>
+    <NAME>ZUI_BMC2_NOTE</NAME>
     <TYPE>SRVD/SRV</TYPE>
-    <DESCRIPTION>Benchmark C1: notes</DESCRIPTION>
+    <DESCRIPTION>Benchmark C2: notes</DESCRIPTION>
     <LANGUAGE>EN</LANGUAGE>
     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
-    <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
-    <SOURCE_URI>./zui_bmc1_note/source/main</SOURCE_URI>
+    <SOURCE_URI>./zui_bmc2_note/source/main</SOURCE_URI>
     <SOURCE_TYPE>ABAP_SOURCE</SOURCE_TYPE>
     <SOURCE_ORIGIN_DESCRIPTION>ABAP Development Tools</SOURCE_ORIGIN_DESCRIPTION>
     <SRVD_SOURCE_TYPE>S</SRVD_SOURCE_TYPE>

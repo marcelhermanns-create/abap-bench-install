@@ -3,11 +3,10 @@
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
    <DDLS>
-    <DDLNAME>ZR_BMC1_NOTE</DDLNAME>
+    <DDLNAME>ZR_BMC2_NOTE</DDLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
-    <DDTEXT>Benchmark C1: note</DDTEXT>
+    <DDTEXT>Benchmark C2: note</DDTEXT>
     <SOURCE_TYPE>W</SOURCE_TYPE>
-    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DDLS>
   </asx:values>
  </asx:abap>
