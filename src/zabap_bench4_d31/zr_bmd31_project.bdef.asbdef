@@ -31,6 +31,7 @@ etag master LocalLastChangedAt
   mapping for zbmd31_phs
   {
     PhaseUUID = phase_uuid; ProjectUUID = project_uuid; Title = title; SequenceNo = sequence_no;
+    PlannedEnd = planned_end;
     LocalLastChangedAt = local_last_changed_at;
   }
 }
@@ -65,6 +66,6 @@ etag master LocalLastChangedAt
   mapping for zbmd31_mbr
   {
     MemberUUID = member_uuid; ProjectUUID = project_uuid; UserName = user_name;
-    MemberRole = member_role; LocalLastChangedAt = local_last_changed_at;
+    MemberRole = member_role; Email = email; LocalLastChangedAt = local_last_changed_at;
   }
 }
