@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "rootPackage": "ZABAP_BENCH",
+  "packages": [
+    { "name": "ZABAP_BENCH_INST", "parent": "ZABAP_BENCH", "languageVersion": "abapCloud", "description": "Benchmark install (temporary)" },
+    { "name": "ZABAP_BENCH_B1", "parent": "ZABAP_BENCH_INST", "languageVersion": "abapCloud", "description": "Benchmark B1: notes app" }
+  ],
+  "repositories": [
+    { "name": "Benchmark install", "url": "https://github.com/marcelhermanns-create/abap-bench-install",
+      "package": "ZABAP_BENCH_INST", "optional": false, "dependsOn": [],
+      "description": "Temporary repository: installer timing of benchmark run B1." }
+  ]
+}
