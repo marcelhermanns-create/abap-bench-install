@@ -9,6 +9,8 @@ define view entity ZC_BMD25_Task
       ProjectUUID,
       Title,
       IsDone,
+      Priority,
+      DueDate,
       LocalLastChangedAt,
       _Phase   : redirected to parent ZC_BMD25_Phase,
       _Project : redirected to ZC_BMD25_Project
