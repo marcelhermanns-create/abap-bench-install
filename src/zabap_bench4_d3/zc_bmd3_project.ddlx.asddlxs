@@ -1,0 +1,16 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Project', typeNamePlural: 'Projects', title: { value: 'Title' } }
+annotate entity ZC_BMD3_Project with
+{
+  @UI.facet: [ { id: 'General', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE, label: 'General', position: 10 },
+               { id: 'Phases',  purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Phases',  position: 20, targetElement: '_Phase' },
+               { id: 'Members', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Members', position: 30, targetElement: '_Member' } ]
+  @UI.hidden: true
+  ProjectUUID;
+  @UI: { lineItem: [ { position: 10 } ], identification: [ { position: 10 } ], selectionField: [ { position: 10 } ] }
+  ProjectID;
+  @UI: { lineItem: [ { position: 20 } ], identification: [ { position: 20 } ] }
+  Title;
+  @UI: { lineItem: [ { position: 30 } ], identification: [ { position: 30 } ] }
+  Status;
+}
