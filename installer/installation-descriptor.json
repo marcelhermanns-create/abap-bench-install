@@ -119,6 +119,12 @@
       "parent": "ZABAP_BENCH4_INST",
       "languageVersion": "abapCloud",
       "description": "Benchmark D20: project BO"
+    },
+    {
+      "name": "ZABAP_BENCH4_D24",
+      "parent": "ZABAP_BENCH4_INST",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark D24: project BO"
     }
   ],
   "repositories": [
