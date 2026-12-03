@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
   "rootPackage": "ZABAP_BENCH4",
+  "fioriAuthContent": {
+    "abapCloud": "ZABAP_BENCH4_FAC"
+  },
   "packages": [
+    {
+      "name": "ZABAP_BENCH4_FAC",
+      "parent": "ZABAP_BENCH4",
+      "languageVersion": "abapCloud",
+      "description": "Benchmark 4: Fiori and authorization content"
+    },
     {
       "name": "ZABAP_BENCH4_INST",
       "parent": "ZABAP_BENCH4",
