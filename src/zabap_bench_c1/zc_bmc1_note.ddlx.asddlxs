@@ -1,0 +1,19 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Note', typeNamePlural: 'Notes', title: { type: #STANDARD, value: 'Title' } }
+annotate entity ZC_BMC1_NOTE with
+{
+  @UI.facet: [ { id: 'General', purpose: #STANDARD, type: #IDENTIFICATION_REFERENCE, label: 'General', position: 10 } ]
+  NoteUuid;
+  @UI.lineItem: [ { position: 10 } ]
+  @UI.identification: [ { position: 10 } ]
+  Title;
+  @UI.lineItem: [ { position: 20 } ]
+  @UI.identification: [ { position: 20 } ]
+  Status;
+  @UI.lineItem: [ { position: 30 } ]
+  @UI.identification: [ { position: 30 } ]
+  CreatedBy;
+  @UI.lineItem: [ { position: 40 } ]
+  @UI.identification: [ { position: 40 } ]
+  CreatedAt;
+}

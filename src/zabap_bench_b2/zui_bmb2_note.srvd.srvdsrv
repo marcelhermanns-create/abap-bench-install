@@ -1,4 +1,0 @@
-@EndUserText.label: 'Benchmark B2: notes'
-define service ZUI_BMB2_NOTE {
-  expose ZC_BMB2_NOTE as Note;
-}

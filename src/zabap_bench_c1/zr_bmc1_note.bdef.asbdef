@@ -1,0 +1,12 @@
+managed;
+define behavior for ZR_BMC1_NOTE alias Note
+persistent table zbmc1_note
+lock master
+etag master LocalLastChanged
+{
+  create; update; delete;
+  field ( readonly, numbering : managed ) NoteUuid;
+  field ( readonly ) CreatedBy, CreatedAt, LastChangedAt, LocalLastChanged;
+  mapping for zbmc1_note { NoteUuid = note_uuid; Title = title; Status = status; CreatedBy = created_by;
+    CreatedAt = created_at; LastChangedAt = last_changed_at; LocalLastChanged = local_last_changed; }
+}

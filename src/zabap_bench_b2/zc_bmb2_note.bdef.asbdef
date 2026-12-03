@@ -1,7 +1,0 @@
-projection;
-define behavior for ZC_BMB2_NOTE alias Note
-{
-  use create;
-  use update;
-  use delete;
-}
