@@ -48,7 +48,8 @@ etag master LocalLastChangedAt
   mapping for zbmd36_tsk
   {
     TaskUUID = task_uuid; PhaseUUID = phase_uuid; ProjectUUID = project_uuid; Title = title;
-    IsDone = is_done; LocalLastChangedAt = local_last_changed_at;
+    IsDone = is_done; Priority = priority; DueDate = due_date;
+    LocalLastChangedAt = local_last_changed_at;
   }
 }
 
