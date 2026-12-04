@@ -1,0 +1,12 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Benchmark D36: member (basic)'
+define view entity ZI_BMD36_Member
+  as select from zbmd36_mbr
+{
+  key member_uuid           as MemberUUID,
+      project_uuid          as ProjectUUID,
+      user_name             as UserName,
+      member_role           as MemberRole,
+      @Semantics.systemDateTime.localInstanceLastChangedAt: true
+      local_last_changed_at as LocalLastChangedAt
+}
