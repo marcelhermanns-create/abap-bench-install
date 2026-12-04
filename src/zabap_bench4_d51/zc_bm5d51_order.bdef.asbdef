@@ -1,0 +1,19 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_BM5D51_Order alias Order
+{
+  use create;
+  use update;
+  use delete;
+
+  use association _Item { create; }
+}
+
+define behavior for ZC_BM5D51_Item alias Item
+{
+  use update;
+  use delete;
+
+  use association _Order;
+}

@@ -1,0 +1,41 @@
+@Metadata.layer: #CORE
+
+@UI: {
+  headerInfo: { typeName: 'Item',
+                typeNamePlural: 'Items',
+                title: { type: #STANDARD, value: 'ItemNo' } },
+  facet: [ { id: 'Item',
+             purpose: #STANDARD,
+             type: #IDENTIFICATION_REFERENCE,
+             label: 'Item',
+             position: 10 } ]
+}
+annotate entity ZC_BM5D51_Item with
+{
+  @UI.hidden: true
+  ItemUuid;
+
+  @UI.hidden: true
+  OrderUuid;
+
+  @UI: { lineItem: [ { position: 10, importance: #HIGH } ], identification: [ { position: 10 } ] }
+  ItemNo;
+
+  @UI: { lineItem: [ { position: 20, importance: #HIGH } ], identification: [ { position: 20 } ] }
+  Product;
+
+  @UI: { lineItem: [ { position: 30 } ], identification: [ { position: 30 } ] }
+  Quantity;
+
+  @UI: { lineItem: [ { position: 40 } ], identification: [ { position: 40 } ] }
+  Unit;
+
+  @UI: { lineItem: [ { position: 50 } ], identification: [ { position: 50 } ] }
+  NetPrice;
+
+  @UI: { lineItem: [ { position: 60 } ], identification: [ { position: 60 } ] }
+  CurrencyCode;
+
+  @UI: { lineItem: [ { position: 70 } ], identification: [ { position: 70 } ] }
+  LocalLastChangedAt;
+}

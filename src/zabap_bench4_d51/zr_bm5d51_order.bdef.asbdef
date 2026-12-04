@@ -1,0 +1,69 @@
+managed implementation in class zbp_r_bm5d51_order unique;
+strict ( 2 );
+
+define behavior for ZR_BM5D51_Order alias Order
+persistent table zbm5d51_ord
+lock master
+authorization master ( instance )
+etag master LocalLastChangedAt
+{
+  create;
+  update;
+  delete;
+
+  association _Item { create; }
+
+  field ( numbering : managed, readonly ) OrderUuid;
+  field ( readonly ) TotalAmount, OrderDate, CreatedBy, CreatedAt, LastChangedBy, LastChangedAt, LocalLastChangedAt;
+
+  determination setOrderDate on modify { create; }
+
+  validation validateCurrency on save { create; field CurrencyCode; }
+  validation validateCustomer on save { create; field Customer; }
+
+  mapping for zbm5d51_ord
+  {
+    OrderUuid          = order_uuid;
+    OrderId            = order_id;
+    Customer           = customer;
+    Country            = country;
+    CurrencyCode       = currency_code;
+    TotalAmount        = total_amount;
+    OrderDate          = order_date;
+    CreatedBy          = created_by;
+    CreatedAt          = created_at;
+    LastChangedBy      = last_changed_by;
+    LastChangedAt      = last_changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}
+
+define behavior for ZR_BM5D51_Item alias Item
+persistent table zbm5d51_itm
+lock dependent by _Order
+authorization dependent by _Order
+etag master LocalLastChangedAt
+{
+  update;
+  delete;
+
+  association _Order;
+
+  field ( numbering : managed, readonly ) ItemUuid;
+  field ( readonly ) OrderUuid, LocalLastChangedAt;
+
+  determination calcTotal on modify { create; field Quantity, NetPrice; }
+
+  mapping for zbm5d51_itm
+  {
+    ItemUuid           = item_uuid;
+    OrderUuid          = order_uuid;
+    ItemNo             = item_no;
+    Product            = product;
+    Quantity           = quantity;
+    Unit               = unit;
+    NetPrice           = net_price;
+    CurrencyCode       = currency_code;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}

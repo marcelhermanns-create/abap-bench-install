@@ -1,0 +1,5 @@
+@EndUserText.label: 'Benchmark5 D51: orders'
+define service ZUI_BM5D51_ORDER {
+  expose ZC_BM5D51_Order as Order;
+  expose ZC_BM5D51_Item  as Item;
+}
