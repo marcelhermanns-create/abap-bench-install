@@ -8,6 +8,7 @@ define view entity ZR_BMD32_Member
       ProjectUUID,
       UserName,
       MemberRole,
+      Email,
       LocalLastChangedAt,
       _Project
 }
