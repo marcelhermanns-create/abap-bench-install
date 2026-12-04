@@ -8,6 +8,7 @@ define view entity ZC_BMD36_Member
       ProjectUUID,
       UserName,
       MemberRole,
+      Email,
       LocalLastChangedAt,
       _Project : redirected to parent ZC_BMD36_Project
 }
