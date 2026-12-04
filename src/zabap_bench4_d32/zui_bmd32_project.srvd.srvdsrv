@@ -1,0 +1,7 @@
+@EndUserText.label: 'Benchmark D32: projects'
+define service ZUI_BMD32_Project {
+  expose ZC_BMD32_Project as Project;
+  expose ZC_BMD32_Phase   as Phase;
+  expose ZC_BMD32_Task    as Task;
+  expose ZC_BMD32_Member  as Member;
+}
